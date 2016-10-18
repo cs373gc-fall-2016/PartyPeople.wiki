@@ -18,22 +18,3 @@ deets on parties
 
 ### States
 deets on states
-
-# How to Use
-deets on how the average joe can navigate and use our site effectively
-
-# Developer Guide
-### Tools Used
-Explain **tools used** (frontend, backend, embedding media services)
-
-### Hosting
-Explain **hosting** (how do you set up AWS server)
-
-### Fork Us!
-deets on how to fork this project and contribute. how to set up environment and whatnot 
-
-# API's
-explain what we used and why we chose them
-
-# The Team
-group name and group members
