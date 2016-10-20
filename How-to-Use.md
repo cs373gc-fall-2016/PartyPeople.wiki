@@ -1,6 +1,6 @@
 ![](https://d3ui957tjb5bqd.cloudfront.net/images/screenshots/products/59/597/597157/political_action-02-f.jpg?1438984799)
 # How to Use
-The fact that you are on this page is already a step in the right direction. This means you are looking to be an informed voter, and to that I say Huzzah! Have no fear for you came to the right place. PartyPeople pulls data from API’s to put all the information you want to know about politics in one place and in a manner that makes it easy to understand.
+The fact that you are on this page is already a step in the right direction. **This means you are looking to be an informed voter, and to that I say Huzzah!** Have no fear for you came to the right place. PartyPeople pulls data from API’s to put all the information you want to know about politics in one place and in a manner that makes it easy to understand.
 
 From the home page, you will be introduced to our four main pillars: Elections, Candidates, States, and Parties. For each pillar, there is a plethora of data on the pillar. 
 
