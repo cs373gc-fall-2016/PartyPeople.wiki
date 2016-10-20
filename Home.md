@@ -13,8 +13,12 @@ Here is a diagram illustrating our four pillars, which I refer to as resources, 
 ### States
 A state’s attributes are its name, capital, population, governor, major party affiliation, and politicians. All the attributes are a string except for population, and politicians. Population is an integer value while politicians are an array of strings because there can be multiple politicians in a particular state. 
 
+The governor field would link to a candidate, party affiliation would link to the party in question, and politicians would also have each listed politician linking to a candidate page.
+
 ### Parties
-A party’s attributes are its name, a description, list of politicians affiliated with the party, list of the states that party has control of, headquarters’ address, leader, and a list of its divisions.
+Each party will have information such as a name, a description, a list of politicians affiliated with the party, a list of the states that party has control of, a headquarters’ address, a leader, and a list of its divisions.
+
+Parties would have an associated image on it's page as well as each affiliated politician linking to that candidates page. Similarly each controlled state would link to that state's page
 
 ### Candidates
 A candidate’s attributes are their name, date of birth, current position in office, the party they affiliate with, their poll numbers, and a list of their contact information.
