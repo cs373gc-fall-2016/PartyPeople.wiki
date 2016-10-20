@@ -23,8 +23,12 @@ Parties would have an associated image on it's page as well as each affiliated p
 ### Candidates
 A candidate’s attributes are their name, date of birth, current position in office, the party they affiliate with, their poll numbers, and a list of their contact information.
 
+With a candidate their position in office can potentially link to a related state for their position and their party affiliation will link to the page with information on that party.
+
 ### Elections
 An election’s attributes are its name, the date of the election, type of election, location, and list of the candidates nominated for the election. 
+
+For an election its location could link to a relevant state, and the nominated candidates would link to those respective candidates pages.
 
 ## Pillar Relationships
 Here is a diagram illustrating the relationship between the four pillars I’ve explained:
