@@ -17,8 +17,83 @@ Explain **hosting** (how do you set up AWS server)
 deets on how to fork this project and contribute. how to set up environment and whatnot 
 
 # API's
-explain what we used and why we chose them
+###### Google Civic API
+The Google Civic API is a project started by Google several years ago to encourage and enhance political awareness in the United States local communities. This API provides several endpoints that return core details of local, state, and federal elections (based on address and election Id) as well as representative and voter information. The Google Civic API stands as the most important source of data scraping, and really, a foundation to our data.
 
+Endpoints
+	- /voterinfo
+	- /representatives
+	- /elections
+Contributions
+	- Elections (all) (name, date, type, location, candidates)
+	- Candidates (name, party, and elections)
+	- States (elections)
+	- Parties (affiliated politicians/candidates)
+
+###### Open States API
+Interestingly enough, SunLight Labs provides a substantial amount of data in regards to the representatives in each state. The data returned not only includes detail descriptions of each state and federal representative (such as name, position, party affiliation, contact information, etc.), but this API also returns equivalent attributes for the local/community representatives. This enormous amount of data returned helps equip our developers in processing many of the key components that are missing from the Google Civic API.
+
+Endpoints
+	- /legislators
+	- /districts
+Contributions:
+	- States (name, majority party affiliation, representatives)
+	- Candidates (name, position, party, contact info, bio)
+	- Parties (affiliated politicians/candidates, states controlled)
+
+###### MediaWiki API
+Wikipedia has been and continues to exist as the largest and most widely used encyclopedia on the Internet. While the Encyclopædia Britannica is the more prestigious (and almost has a 250 year head start on Wikipedia) source, the collaborative work on the Wikipedia articles help place Wikipedia as a considerable competitor against the Encyclopædia Britannica.
+
+The immense amount of work on Wikipedia includes a wide variety of articles that supply the basic state (capital, population, etc.) and political party (name, description, etc.) information we're looking for.
+
+Endpoints
+	- /api.php
+Contributions 
+	- States (name, capital, population, governor )
+	- Party (name, description, HQ address, leader)
+
+###### Open FEC API
+The FEC (Federal Election Commission), an agency geared towards regulating the campaign finances and contributions, recently began a campaign on publishing their data through RESTful APIs. Their API discloses candidate and committee financial details, which are key to supporting the missing election candidate information from other APIs.
+
+Endpoints
+	- /election-dates
+	- /candidates
+	- /candidates-search
+	- /candidates-total
+	- /candidate
+	- /names/candidates
+Contributions
+	- Federal Elections information and date, Candidate information 
+	- Candidates (Date of birth)
+	- Elections (name, date, location, type)
+
+###### Huffington Post API
+The Huffington Post is a large media organization that provides news media and pollister results, often over politics. Fortunately, the Huffington Post publicly discloses their news and pollister results through an API. A particular topic from the API that maintains our interest is the favorability ratings, which includes the poll numbers revealing the percentage of users that like or dislike a candidate. This will aid in distributing more complete candidate information.
+
+Huffington Post API: 
+Endpoints
+	- /polls
+Contributions
+	- Candidates (poll numbers/favorability)
+
+###### GovTrack.Us API
+GovTrack is an online entity that was the first to create open data on Congress's legislation and official records. This entity delivers a free to use API that gives information on the representatives in office (names, date of birth, etc.) and bills passed or currently being processed in Congress. Our intents lie more towards scraping data on the representatives in office, not so much the bills.
+
+GovTrack Us API:
+Endpoints
+	- /person
+Contributions
+	- Candidates (names, summary, date of birth)
+
+###### Ballotpedia API
+Much like the Wikipedia, Ballotpedia pursues to be an encyclopedia on United States politics and elections. The magnitude of election and candidate information that Ballotpedia discloses places Ballotpedia as a serious candidate for us in terms of data scraping. While their APIs are only available to select organizations, we may find uses for Ballotpedia to support the missing candidate, party, election, and state information that we're longing so much for.
+
+Contributions
+	- Elections(type, state it's in, description, election date), 
+	- Candidates (names, summary, date of birth, party affiliation, previous offices held) 
+
+###### OpenSecrets API
+A non-profit organization, Open Secrets is a product of the Center for Responsive Politics, which equips its audience with candidate financial information and biographies. Once again, another important candidate for sustaining candidate data in an accurate manner, but Open Secrets discloses direct concerns to API users on the republishing and commercial use of its data.
 
 # PartyPeople API
 PartyPeople will be creating an API so developers can access our data and use it for their purposes. While the API has not yet been created (it will be after Phase 2), the documentation for it can be found on [Apiary](http://docs.partypeople.apiary.io/#).
