@@ -5,17 +5,31 @@ Though we might have a silly name, we have a mighty goal. There are enough barri
 While this site is intended for eligible voters to increase their knowledge about current elections in their area, at both a local, state, and federal level, anyone is welcome to browse for political information. You can go from one page to another, seeing how elections, candidates, parties, and states relate, and increasing your knowledge about the current political arena.
 
 # Pillars
-explanation of pillars and how they intertwine
-include **diagram** image so it's easy to see the relationship between pillars
+PartyPeople stands tall on four major pillars.  These pillars are states, parties, candidates (or politicians), and elections.  States are the 50 states of the United States such as Texas, California, and Alaska. Parties are the political parties such as Democratic, Republican, and Libertarian. Ted Cruz, Gary Johnson, and Nancy Pelosi are members of the candidates’ pillar. The United States government is a representative democracy which means voting. Thus, the elections’ pillar is our last but not least remaining pillar. Examples of elections would be general presidential elections and congressional district elections.
 
-### Elections
-deets on elections
-
-### Candidates
-deets on candidates
-
-### Parties
-deets on parties
+Here is a diagram illustrating our four pillars, which I refer to as resources, and their attributes that I will elaborate on in the next sections:
+![](http://i.imgur.com/UrKW26W.png)
 
 ### States
-deets on states
+A state’s attributes are its name, capital, population, governor, major party affiliation, and politicians. All the attributes are a string except for population, and politicians. Population is an integer value while politicians are an array of strings because there can be multiple politicians in a particular state. 
+
+### Parties
+A party’s attributes are its name, a description, list of politicians affiliated with the party, list of the states that party has control of, headquarters’ address, leader, and a list of its divisions.
+
+### Candidates
+A candidate’s attributes are their name, date of birth, current position in office, the party they affiliate with, their poll numbers, and a list of their contact information.
+
+### Elections
+An election’s attributes are its name, the date of the election, type of election, location, and list of the candidates nominated for the election. 
+
+## Pillar Relationships
+Here is a diagram illustrating the relationship between the four pillars I’ve explained:
+![](http://i.imgur.com/RtoYUfR.png)
+
+A state can have many elections held within it while the same election can occur across multiple states.  For example, the 2016 presidential race is going on across all the states of the United States. The general election and Texas’ 23rd Congressional District election are both in the State of Texas. This is a “many to many” relationship. Elections also have a “many to many” relationship with parties and candidates. An election can be influenced by multiple parties while a party can participate in multiple elections. Candidates can be nominated at one or multiple elections while elections can have multiple candidates.  A state can have multiple candidates affiliated with it. However, a candidate cannot be elected in another state while they are already elected in one state. This is a “one to many” relationship.  Another “one to many” relationship can be observed between parties and politicians.  A party can have multiple politicians, but a politician cannot represent one party.
+
+## UML Class Design
+Here is another diagram that illustrates our design:
+![](http://i.imgur.com/zrYf8wj.png)
+
+The design we have in mind is a REST domain, resource, service model.  Domain is our application that maps our routes to the correct html.  Resources are instances of our pillars.  Each resource has setter and getter methods which will essentially call methods in our services.  Services as shown above focuses on our database. This is broken down into four basic functionalities (insert, select, update, and delete).  Insert is capable of adding to our tables. Select grabs a table or an item while also having methods to handle our third party API calls. Update is for updating already created items in our table and using multiple flavors of joining tables.  Delete drops a table. This design is subject to change tackle the project.
