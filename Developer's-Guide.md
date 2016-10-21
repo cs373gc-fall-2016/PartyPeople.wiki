@@ -2,7 +2,7 @@
 # Developer Guide
 ### Tools Used
 ###### Front End
-The main tool used for Front End development in Phase 1 was **[Twitter Bootstrap](http://getbootstrap.com/)**. Bootstrap's **Carousel** functionality was used to create the home page, where the carousel displays images relating to each model and upon clicking them, the user is redirected to a table with all the instances of that model. The **DataTables** functionality was used to created the tables in the model pages, allowing for the table to be sortable in ascending or descending order by any column, as well as adding a search bar so the user can filter rows based on keywords. The **grid system** was also used throughout the application, allowing for web pages to be responsive and helping organize content.
+The main tool used for Front End development in Phase 1 was **[Twitter Bootstrap](http://getbootstrap.com/)**. Bootstrap's **Carousel** functionality was used to create the home page, where the carousel displays images relating to each model and upon clicking them, the user is redirected to a table with all the instances of that model. The **DataTables** functionality was used to created the tables in the model pages, allowing for the table to be sortable in ascending or descending order by any column, as well as adding a search bar so the user can filter rows based on keywords. The **grid system** was also used throughout the application, allowing for web pages to be responsive and helping organize content. Bootstrap's **navbar** was also used to create a navigation bar with collapsible options on each page.
 
 ###### Back End
 The team chose to host the application using **[Amazon Web Services](https://aws.amazon.com/)** as it is more commonly used in industry. See the section below on [Hosting](https://github.com/cs373gc-fall-2016/PartyPeople/wiki/Developer's-Guide#hosting) for more details about how hosting was set up and the difficulties the team ran into. The application also uses **[Flask](http://flask.pocoo.org/)** as the Back End framework to use its routing system and template engine (at least in Phase 1, more to come later). **[SQLAlchemy](http://www.sqlalchemy.org/)** was also used to create models for the database that will be built in Phase 2.
@@ -87,7 +87,7 @@ Contributions
 * Elections (name, date, location, type)
 
 ### Huffington Post API
-The Huffington Post is a large media organization that provides news media and pollister results, often over politics. Fortunately, the Huffington Post publicly discloses their news and pollister results through an API. A particular topic from the API that maintains our interest is the favorability ratings, which includes the poll numbers revealing the percentage of users that like or dislike a candidate. This will aid in distributing more complete candidate information.
+The Huffington Post is a large media organization that provides news media and pollster results, often over politics. Fortunately, the Huffington Post publicly discloses their news and pollster results through an API. A particular topic from the API that maintains our interest is the favorability ratings, which includes the poll numbers revealing the percentage of users that like or dislike a candidate. This will aid in distributing more complete candidate information.
 
 Huffington Post API: 
 Endpoints
