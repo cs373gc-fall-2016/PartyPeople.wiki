@@ -51,9 +51,9 @@ Of course, we can't just make up the data ourselves, so we have to look towards 
 
 
 #### Send RESTful Requests to APIs
-You would think that the best part of data collection is finding the data sources, but assembling and interpreting the received data brings out your true inner excitement (but not the giggling kind of excitement, this is serious work). Much like a power tools in construction, we often use "tools" in programming, in this case, several Python libraries/modules. 
+You would think that the best part of data collection is finding the data sources, but assembling and interpreting the received data brings out your true inner excitement (but not the giggling kind of excitement, this is serious work). Much like using power tools in construction, we often use "tools" in programming, in this case, Python libraries/modules. 
 
-BeautifulSoup, for one, is perhaps one of the most widely used Python libraries that we is used in our scraping programs. It has a profound nature of translating a URL request into a multi-depth, dictionary based Python object. This library is extremely powerful, in such ways, that the programmer can easily map which objects from the response to manipulate. The issue with using BeautifulSoup, however, is that BeautifulSoup is primarily for converting HTML into Python based objects (scraping website UIs). 
+BeautifulSoup is perhaps one of our most widely Python module in our scraping programs. It has a profound nature of translating a URL request into a multi-depth, dictionary based Python object. This module equips the programmer to easily map which objects from the response to manipulate. The issue with using BeautifulSoup, however, is that BeautifulSoup is primarily for converting HTML into Python based objects (scraping website UIs). 
 
 Which brings me to the more important libraries/modules...
 
