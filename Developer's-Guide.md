@@ -47,7 +47,7 @@ For the first phase of the project, since only a few instances of each model wer
 The second phase composed of a much greater momentum of data collection. The goal of the second phase was not only to make the pages dynamic, but to make the website insightful in some manner (more or less assembling lots of relevant information). In order to accomplish this task, a variety of steps needed to take place.
 
 #### Locating Resourceful APIs
-We can't just make up the data ourselves, of course, so we have to look towards other publicly disclosed APIs that provide the data we need. While there are thousands of APIs out there, the APIs that really stick out are Google Civic API, GovTrackUs API, OpenFEC API, Huffington Post API, Mediawiki API, and Open States. Normally it wouldn't be ideal to use so many APIs, but the fact of the matter is that the data we're looking isn't coincidentally only in a select few APIs. If you're interested in each of these APIs, please scroll below to see each API in more detail.
+Of course, we can't just make up the data ourselves, so we have to look towards other publicly disclosed APIs that provide the data we need. While there are thousands of APIs out there, the APIs that really stick out are Google Civic API, GovTrackUs API, OpenFEC API, Huffington Post API, Mediawiki API, and Open States. Normally it wouldn't be ideal to use so many APIs, but the fact of the matter is that the data we're looking isn't coincidentally only in a select few APIs. If you're interested in each of these APIs, please scroll below to see each API in more detail.
 
 
 #### Send RESTful Requests to APIs
