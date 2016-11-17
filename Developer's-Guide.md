@@ -19,6 +19,40 @@ The team chose to host the application using **[Amazon Web Services](https://aws
 ##### Others
 **[Apiary](https://apiary.io/)** was used in order to document the PartyPeople API so that other developers can obtain the data PartyPeople runs on. Apiary has a pretty simple UI and an in-site text editor that makes creating the documentation easier. **[Slack](https://slack.com/)** was used to communicate throughout the project. It was hooked up to the GitHub repository, so anytime something happened to the repository, whether someone pushed, commented on an issue, or created new tasks, the whole team would be notified via a bot post in a specific "GitHub" Slack channel. The team also had a "Scheduling" channel where team members posted what time they planned to work and where, so that the team could come together and create the application. **[yUML](http://yuml.me/)** was used to create simply UML diagrams online, to help the team visualize the interactions between the pillars and see the attributes of each pillar listed out. The team also adopted the **[ZenHub GitHub Extension](https://www.zenhub.com/)** which essentially transforms the GitHub UI into a more agile-oriented development process. ZenHub creates boards in GitHub and displays tasks as note cards on these boards. Team members can click and drag these tasks across boards to indicate where in the development cycle that task is. Our team mainly used the boards to categorize the tasks as "To-Do", "In Progress", "In Review", or as "Closed". There are more advanced features in ZenHub that our team has not yet explored, but we might discover them as progress on the application continues.
 
+**[PlanIt Poker](http://www.planitpoker.com/)** was used to create user stories for the last phase. The team got together and created user stories based off the requirements. We talked through each requirement and wrote down a quick summary of what needed to be done. After we had all of our stories, we all logged into PlanIt Poker and voted on how much effort we thought each task would be. We chose to vote on effort as opposed to time, because one of the team members had done a similar process at a previous internship and they determined the effort of each story as opposed to how much time it would take. The voting started off by some team members describing what they thought the story would entail. Each team member then estimated how much effort each story might take. If there were large differences in the estimates, the person who thought the story would take the least effort would say why they thought it was easy, and then the person who thought the story would take a lot of effort explained their reasoning, and then the team voted again if they thought it was necessary.
+
+The following are the stories the team created, with the estimated and actual efforts:
+- Create a search API call
+    - Estimated Effort: 3
+    - Actual Effort: 3
+- Create the search results page
+    - Estimated Effort: 3
+    - Actual Effort: 5
+- Add a search bar to the header
+    - Estimated Effort: 1
+    - Actual Effort: 1
+- Create a search query for the database
+    - Estimated Effort: 5
+    - Actual Effort: 3
+- Create a presentation for the project as a whole
+    - Estimated Effort: 2
+    - Actual Effort: 3
+- Create a critique of our website
+    - Estimated Effort: 2
+    - Actual Effort: 2
+- Create a critique of another team's website
+    - Estimated Effort: 3
+    - Actual Effort: 2
+- Create a visualization page of another team's API
+    - Estimated Effort: 8
+    - Actual Effort: TBA
+- Update the wiki to reflect new updates to PartyPeople.me
+    - Estimated Effort: 2
+    - Actual Effort: 2
+- Update Apiary to reflect changes to our API
+    - Estimated Effort: 1
+    - Actual Effort: 1
+
 ### Hosting
 ###### AWS Elastic Beanstalk Setup
 We used AWS Elastic Beanstalk, a service for deploying and scaling web applications, to host our site. We elected to use this over Amazon’s other option, EC2, because Elastic Beanstalk automatically handles capacity provisioning, loading balancing, and auto-scaling. Additionally, we did not need the level of fine tuning possible with EC2.
