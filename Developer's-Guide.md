@@ -23,35 +23,25 @@ The team chose to host the application using **[Amazon Web Services](https://aws
 
 The following are the stories the team created, with the estimated and actual efforts:
 - Create a search API call
-    - Estimated Effort: 3
-    - Actual Effort: 3
+    - Estimated Effort: 3; Actual Effort: 3
 - Create the search results page
-    - Estimated Effort: 3
-    - Actual Effort: 5
+    - Estimated Effort: 3; Actual Effort: 5
 - Add a search bar to the header
-    - Estimated Effort: 1
-    - Actual Effort: 1
+    - Estimated Effort: 1; Actual Effort: 1
 - Create a search query for the database
-    - Estimated Effort: 5
-    - Actual Effort: 3
+    - Estimated Effort: 5; Actual Effort: 3
 - Create a presentation for the project as a whole
-    - Estimated Effort: 2
-    - Actual Effort: 3
+    - Estimated Effort: 2; Actual Effort: 3
 - Create a critique of our website
-    - Estimated Effort: 2
-    - Actual Effort: 2
+    - Estimated Effort: 2; Actual Effort: 2
 - Create a critique of another team's website
-    - Estimated Effort: 3
-    - Actual Effort: 2
+    - Estimated Effort: 3; Actual Effort: 2
 - Create a visualization page of another team's API
-    - Estimated Effort: 8
-    - Actual Effort: TBA
+    - Estimated Effort: 8; Actual Effort: TBA
 - Update the wiki to reflect new updates to PartyPeople.me
-    - Estimated Effort: 2
-    - Actual Effort: 2
+    - Estimated Effort: 2; Actual Effort: 2
 - Update Apiary to reflect changes to our API
-    - Estimated Effort: 1
-    - Actual Effort: 1
+    - Estimated Effort: 1; Actual Effort: 1
 
 ### Hosting
 ###### AWS Elastic Beanstalk Setup
