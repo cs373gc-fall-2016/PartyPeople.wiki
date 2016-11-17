@@ -176,3 +176,5 @@ A non-profit organization, Open Secrets is a product of the Center for Responsiv
 # PartyPeople API
 PartyPeople uses these API's to create an API of our own, the documentation for it can be found on [Apiary](http://docs.partypeople.apiary.io/#). The PartyPeople API is used in our own site to allow for our front end to communicate with our back end. The API will turn the front-end's GET request into a database query, which is then executed on the database in AWS. The query's results are then sent back through the API back to the front-end where the webpages are then populated with the information returned. This API was built using [flask-restless] (
 https://flask-restless.readthedocs.io/en/stable/quickstart.html) to create the routes for these GET calls. Each function structures the corresponding DB query using the provided parameters passed in path by the URL call to the API, and returns the result back as a JSON object. 
+
+# Search Capabilities
