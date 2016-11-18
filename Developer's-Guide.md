@@ -201,4 +201,30 @@ A non-profit organization, Open Secrets is a product of the Center for Responsiv
 PartyPeople uses these API's to create an API of our own, the documentation for it can be found on [Apiary](http://docs.partypeople.apiary.io/#). The PartyPeople API is used in our own site to allow for our front end to communicate with our back end. The API will turn the front-end's GET request into a database query, which is then executed on the database in AWS. The query's results are then sent back through the API back to the front-end where the webpages are then populated with the information returned. This API was built using [flask-restless] (
 https://flask-restless.readthedocs.io/en/stable/quickstart.html) to create the routes for these GET calls. Each function structures the corresponding DB query using the provided parameters passed in path by the URL call to the API, and returns the result back as a JSON object. 
 
+Optimizations
+
+As we continued to develop our website, we noticed that a large portion of the page load time was occurring due to the database APIs. The APIs appeared to be returning the data after undergoing expensive operations to join all the tables. In pursuit of speeding up the load time, we decided to write several new API endpoints, each of which run their own python script to manually massage and join the tables. Taking advantage of python dictionaries (hash tables), the results revealed that the scripts manually joining the tables significantly reduced the load time (between 1 minute and 33 seconds to 1 second). Overall, the average page load time was only a few seconds at most, instead of several minutes from before these changes.
+
+Depending on the number of rows being returned, the greater the return amount, the longer it would take to load. Fortunately, the python scripts consistently take the same amount of time to load, and they all load within a reasonable time frame. Of course, with pagination everything would be much quicker, but we decided to go with a eager cache (load all of the data at once since it wasn't going to take long anyway).
+
+Former to Optimized:
+
+ - /api/election to /api/elections
+ - /api/candidate to /api/candidates
+ - /api/party to /api/parties
+ - /api/state to /api/states
+
+
 # Search Capabilities
+Search is a common feature in modern websites. Most websites provide a search feature, however, often times these websites do not provide the flexible searching algorithms that we provide. In our search results, we provide the option to see if the search finds any "and" or "or" results, as well as which model and attribute the search result is found. 
+
+The difference between "and" and "or" is in regards to:
+
+ - "and" : All of the words in the search must exist in be in the same order.
+ - "or" : Only one of the words needs to exist, and the words can be in any order.
+
+Through entering a search term in the search box in the header, you'll be brought to a search results page, where you can choose to display the "and" or "or" results. Below the and/or switch, you'll see 4 sections, each a title of a model and the search results of that particular model. 
+
+##Search Implementation
+
+We simply just created a API route that runs a python script over the search term. The script queries for all of the data of every model, iterates over each model's attribute, and searches each row of data for whether the search term exists (based on whether its a "or" or "and" search). The frontend then calls the API and displays the results.
